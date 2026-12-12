@@ -74,6 +74,9 @@ When Apple decided to drop 32-bit support with macOS Catalina, many Mac games be
 >  These games are filtered out when clicking on the Apple logo to filter the Mac-only games. Unfortunately, many 64-bit games are incorrectly assumed to be 32-bit. Some of them are listed [here](https://docs.google.com/spreadsheets/d/17DkOsI9AwAT4dzPkLmunYJJmUpf1FuWR62Q1vAEfJzM/edit?usp=sharing).
 > Additionally, games that were delisted from the store are all reported as 64-bit in the library, whether the database says so or not.
 
+- [mac32](https://github.com/Shagulka/mac32) runs selected 32-bit Intel Mac programs on current macOS through Rosetta.
+- [DiRT 3 Launcher for Apple Silicon](https://github.com/PipeKnight/dirt3-apple-silicon-launcher) uses a patched mac32 runtime to run the original 32-bit Mac edition of DiRT 3 Complete Edition. It requires macOS 15+, Rosetta, and your own supported Steam or standalone Mac copy.
+
 ## <a id="ios-versions"></a>iOS Versions
 
 Some Windows games have also been released for iPhone and iPad, and those apps can technically run on Apple Silicon-based Macs when allowed by their publishers on the App Store, which is arguably the closest thing to a native macOS version. However, many games are simply not allowed to run. There is a workaround for this with [PlayCover](https://playcover.io/), [Pear Silicone](https://pearsilicone.techoxium.com/) and [Sideloadly](https://sideloadly.io/), which are free apps that allow sideloading and running decrypted iOS/iPadOS apps on Apple Silicon-based Macs.
