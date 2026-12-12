@@ -269,7 +269,7 @@ Edward Mendelson even made a custom distribution of SheepShaver with additional 
 
 Additionally, [Snow](https://snowemu.com/) emulates 680x0-based Macs, from the original Macintosh 128K to the Macintosh IIx, IIcx, and SE/30. [UTM](https://mac.getutm.app/) can also run Intel-based Mac apps, including 32 bits ones, on Apple Silicon, but it's probably too slow to run most games decently enough.
 
-To emulate PowerPC-based Macs, you can use [UTM](https://mac.getutm.app/) (to run MacOS X 10.0 to 10.5), [SheepShaver](http://sheepshaver.cebix.net/) (for up to MacOS 9.0.4), or [InfiniteMac.org](InfiniteMac.org) to run Mac emulators directly in your web browser.
+To emulate PowerPC-based Macs, you can use [UTM](https://mac.getutm.app/) (to run MacOS X 10.0 to 10.5), [SheepShaver](http://sheepshaver.cebix.net/) (for up to MacOS 9.0.4), or [InfiniteMac.org](InfiniteMac.org) to run Mac emulators directly in your web browser. A new project called [Ptolemy](https://github.com/dadanobel/ptolemy/) emulates PowerPC processors on Apple Silicon with support for Apple's Hypervisor and emulation of 3D hardware acceleration, much faster than original hardware. It supports both MacOS 9 and MacOS X.
 
 ## <a id="game-engine-ports-hacks-and-patches"></a>Game Engine Ports, Hacks, and Patches
 
